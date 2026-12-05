@@ -37,7 +37,6 @@
     "format:check": "prettier --check \"{src,demo}/**/*.{ts,tsx,vue,json,css}\" \"*.{ts,js,json}\""
   },
   "resolutions": {
-    "tar": ">=7.5.7",
     "minimatch": "^11.0.5"
   },
   "peerDependencies": {
