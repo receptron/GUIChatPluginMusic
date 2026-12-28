@@ -46,6 +46,7 @@
   "dependencies": {
     "@modernized/osmd-audio-player": "^1.0.2",
     "jspdf": "^4.2.1",
+    "opensheetmusicdisplay": "^2.0.0",
     "svg2pdf.js": "^2.8.1"
   },
   "devDependencies": {
