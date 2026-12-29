@@ -297,12 +297,12 @@
   resolved "https://registry.yarnpkg.com/@keyv/serialize/-/serialize-1.1.1.tgz#0c01dd3a3483882af7cf3878d4e71d505c81fc4a"
   integrity sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==
 
-"@modernized/osmd-audio-player@^1.0.2":
-  version "1.0.2"
-  resolved "https://registry.yarnpkg.com/@modernized/osmd-audio-player/-/osmd-audio-player-1.0.2.tgz#263e96c1b6cbb19486f34ff833951b0aada8d611"
-  integrity sha512-e6y2L6Gq0tEK7c7x3OA8tdOY/nxBn3cdI+8zPljIiNPgYXl2IzZ0g79htCS0z5JPwh1uY3rz0hRFdvadE79TZA==
+"@modernized/osmd-audio-player@^1.0.3":
+  version "1.0.3"
+  resolved "https://registry.yarnpkg.com/@modernized/osmd-audio-player/-/osmd-audio-player-1.0.3.tgz#d11c6d2887d28b9d975eb7226baa45f516d98e75"
+  integrity sha512-o5RJc7XPVDY1K66bQVYfgpxpCm5yjqks5nsn1cf8VZhm4NPrON6RGNweFEEguoYRnWW3ot8Lsi+X7wqcHXLGng==
   dependencies:
-    opensheetmusicdisplay "^2.0.0"
+    opensheetmusicdisplay "^2.2.1"
     soundfont-player "^0.12.0"
     standardized-audio-context "^25.3.77"
 
@@ -2597,7 +2597,7 @@ onetime@^5.1.0:
   dependencies:
     mimic-fn "^2.1.0"
 
-opensheetmusicdisplay@^2.0.0:
+opensheetmusicdisplay@^2.0.0, opensheetmusicdisplay@^2.2.1:
   version "2.3.1"
   resolved "https://registry.yarnpkg.com/opensheetmusicdisplay/-/opensheetmusicdisplay-2.3.1.tgz#47d1093a4a83c84f91b428950e936470518508e9"
   integrity sha512-0mvP1KzFFi3/oYdOmsHqGbvFRxWiThkC9TAeGJPFWPHxD4HbfPXXqoDy+jCQr/dBNGnFKxeYeYwD3Cipgyz+Sg==
